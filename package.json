@@ -1,0 +1,21 @@
+{
+  "name": "tp-tests-nodejs",
+  "version": "1.0.0",
+  "description": "TP sur les tests unitaires et fonctionnels en Node.js sans framework externe.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MABROUK227/tp-tests-nodejs.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/MABROUK227/tp-tests-nodejs/issues"
+  },
+  "homepage": "https://github.com/MABROUK227/tp-tests-nodejs#readme"
+}
